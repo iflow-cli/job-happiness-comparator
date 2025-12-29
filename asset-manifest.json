@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/job-happiness-comparator/static/css/main.e339a0eb.css",
+    "main.js": "/job-happiness-comparator/static/js/main.7742362a.js",
+    "static/js/453.61aadf47.chunk.js": "/job-happiness-comparator/static/js/453.61aadf47.chunk.js",
+    "index.html": "/job-happiness-comparator/index.html",
+    "main.e339a0eb.css.map": "/job-happiness-comparator/static/css/main.e339a0eb.css.map",
+    "main.7742362a.js.map": "/job-happiness-comparator/static/js/main.7742362a.js.map",
+    "453.61aadf47.chunk.js.map": "/job-happiness-comparator/static/js/453.61aadf47.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e339a0eb.css",
+    "static/js/main.7742362a.js"
+  ]
+}
