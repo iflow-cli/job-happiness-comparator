@@ -13,7 +13,7 @@
 
 ## 🚀 在线体验
 
-访问：[https://YOUR_GITHUB_USERNAME.github.io/job-happiness-comparator](https://YOUR_GITHUB_USERNAME.github.io/job-happiness-comparator)
+访问：[https://iflow-cli.github.io/job-happiness-comparator/)
 
 ## 📦 本地运行
 
